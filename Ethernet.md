@@ -34,7 +34,7 @@ with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
     s.sendall(b'Hello, world')
     data = s.recv(1024)
 ```
-###Links:
+### Links:
   * Socket programming:[https://realpython.com/python-sockets/](https://realpython.com/python-sockets/)
   * TCP/IP:[https://www.geeksforgeeks.org/tcp-ip-model/](https://www.geeksforgeeks.org/tcp-ip-model/)
 
