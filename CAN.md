@@ -1,5 +1,5 @@
    CAN is a multi-master bus for connecting electronic control units. The communication
-relies on a voltage differential between these two lines and so is NOT sensitive to noise.
+relies on a voltage differential between these two lines and so is not sensitive to noise.
 A node consists of:
  * Micro controller - STM32
  * CAN controller - MCP 2515
